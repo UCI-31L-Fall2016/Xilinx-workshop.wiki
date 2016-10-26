@@ -48,3 +48,4 @@ The readme file located at [readme](http://www.xilinx.com/support/documentation/
 
 * 4:15 PM – 5:00 PM    **Lab 6: Hardware Debugging**
  
+The schedule is subject to change
