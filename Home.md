@@ -14,6 +14,9 @@ You can download the lab docs from [here]( http://www.xilinx.com/support/documen
 
 The readme file located at [readme](http://www.xilinx.com/support/documentation/university/vivado/workshops/vivado-fpga-design-flow/materials/2016x/Basys3/readme_basys3.docx) will guide them to create the directory structure referenced in the labdocs.
 
+##Location (for both days)
+CalIt 2 room 3008
+
 ##First day schedule (Monday Oct 31st)
 
 * 09:00 AM – 09:15 AM    **Class Intro**
