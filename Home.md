@@ -1,6 +1,6 @@
 ##Registration
 
-Every group in EECS 31L class should fill the [google form](https://docs.google.com/forms/d/e/1FAIpQLSffQDz9M7JoQVRNHaZLhNAU0SuWthgkqdaqpbs4PFwZHuex6Q/viewform) to be able to have one of their members to go to the workshop. There are only 40 seats available.
+Every group in EECS 31L class should fill the [google form](https://docs.google.com/forms/d/e/1FAIpQLSffQDz9M7JoQVRNHaZLhNAU0SuWthgkqdaqpbs4PFwZHuex6Q/viewform) to be able to have one of their members to go to the workshop. There are only 40 seats available in this classroom.
 
 ##Preparation
 
