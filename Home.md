@@ -42,9 +42,9 @@ The readme file located at [readme](http://www.xilinx.com/support/documentation/
 
 * 11:30 AM – 12:15 PM     **Hardware Debugging**
 
-* 1:00 PM – 2:00 PM   **Lab 4: Using IP Catalog**
+* 1:00 PM – 1:50 PM   **Lab 4: Using IP Catalog**
 
-* 3:00 PM – 4:00 PM    **Lab 5: Xilinx Design Constraints**
+* 3:10 PM – 4:00 PM    **Lab 5: Xilinx Design Constraints**
 
 * 4:15 PM – 5:00 PM    **Lab 6: Hardware Debugging**
  
