@@ -12,6 +12,8 @@ Download the lab source files from [here](http://www.xilinx.com/support/document
 
 You can download the lab docs from [here]( http://www.xilinx.com/support/documentation/university/vivado/workshops/vivado-fpga-design-flow/materials/2016x/2016_2_artix7_labdocs_pdf.zip)
 
+The slides of the workshop are available [here](https://eee.uci.edu/16f/16050/2016_2_artix7_docs_pdf.zip)
+
 The readme file located at [readme](http://www.xilinx.com/support/documentation/university/vivado/workshops/vivado-fpga-design-flow/materials/2016x/Basys3/readme_basys3.docx) will guide them to create the directory structure referenced in the labdocs.
 
 ##Location (for both days)
